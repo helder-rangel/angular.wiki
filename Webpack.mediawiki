@@ -1,4 +1,4 @@
-A configuração do webpack no Angular traz comandos para inicialização da aplicação, para geração de código de produção, os módulos presentes no framework bem como diversas dependências usadas no processo de desenvolvimento., como o Typescript 2.5.3.
+A configuração do webpack no Angular traz comandos para inicialização da aplicação, para geração de código de produção, os módulos presentes no framework bem como diversas dependências usadas no processo de desenvolvimento, como o Typescript 2.5.3, neste caso.
 {
   "name": "urban",
   "version": "0.0.0",
