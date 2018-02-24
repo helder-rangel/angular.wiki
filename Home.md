@@ -1,13 +1,19 @@
 # Angular
 # Projeto Angular para a Disciplina Linguagem de Script
 <img src="https://angular.io/assets/images/logos/angular/angular.png">
-## Descrição
+**## ## Descrição**
 
 ***
 
-Foi implementada uma Single Page Aplication (SPA) utilizando o framework Angular. O projeto é baseado nos cursos on-line sobre Angular feitos nos sites loiane.training e udemy.com, entre dezembro de 2017 e fevereiro de 2018.
+Foi implementada uma Single Page Aplication (SPA) utilizando o framework Angular. O projeto é baseado nos cursos on-line sobre Angular feitos nos sites loiane.training e <a href=
+"https://www.udemy.com/curso-de-desenvolvimento-web-com-es6-typescript-e-angular-4/learn/v4/overview">Udemy</a>, entre dezembro de 2017 e fevereiro de 2018.
 
 <img src="http://helderrangel.com.br/imagens/blocos-angular.png">
+O Nodejs pode ser baixado a partir do site https://nodejs.org. A instalação de outros requisitos pode ser feita via NPM:
+
+npm install -g typescript
+
+npm install -g @angular/cli
 
 Para criar o projeto, use o comando ng g new nomedoprojeto - que deve começar com uma letra. Em seguida, entre no diretório nomedoprojeto para criar ali componentes, diretivas, serviços, utilizando o Angular cli:
 
@@ -17,19 +23,6 @@ Para criar o projeto, use o comando ng g new nomedoprojeto - que deve começar c
 - para criar diretiva: ng g d nomedadiretiva
 
 Ao utilizar algumas extensões do VSCode sua produtividade pode aumentar, automatizando a importação de módulos nativos do Angular, por exemplo. A sugestão é de instalar extensões como a de Balram Chavan - chamada de "Angular 2,4 and upcoming latest Typescript Snippets". Outra exensão útil é de John Papa, "Angular v2 TypeScript Snippets". "Auto Import", de steiates, importa automaticamente módulos do Angular, o único problema é que ele mistura os módulos importados do desenvolver com os do Angular. Os módulos do Angular devem ser listados no topo, logo abaixo, separados por uma linha, devem seguir listados os módulos do desenvolvedor. A extensão HTML snippets facilita o trabalho com HTML, já o "vscode-icons", de Roberto Huertas, identifica cada um dos tipos de arquivos usados nos projetos.
-
-O Nodejs pode ser baixado a partir do site https://nodejs.org.
-
-A instalação de requisitos podem ser feitas via NPM:
-
-npm install -g typescript
-
-npm install -g @angular/cli
-
-https://gist.github.com/5b3e69fc0b0e3875ae9dadf3728b0c2b.git
-
-<a href=
-"https://www.udemy.com/curso-de-desenvolvimento-web-com-es6-typescript-e-angular-4/learn/v4/overview">Curso Udemy</a>
 
 Um detalhe importante, para você que vai usar o Bootstrap dentro de um projeto Angular, é seguir as instruções do site https://ng-bootstrap.github.io/#/getting-started. 
 
