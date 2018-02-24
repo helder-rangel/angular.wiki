@@ -1,5 +1,5 @@
 # Angular
-# Projeto Angular para a Disciplina Linguagem de Script
+# Projeto Angular para a Disciplina Linguagem de Script: Pássaro Urbano, SPA de ofertas
 <img src="https://angular.io/assets/images/logos/angular/angular.png">
 
 ***
