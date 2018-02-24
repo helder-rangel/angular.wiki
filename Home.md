@@ -1,7 +1,7 @@
 # Angular
 # Projeto Angular para a Disciplina Linguagem de Script
 <img src="https://angular.io/assets/images/logos/angular/angular.png">
-**## ## Descrição**
+Descrição
 
 ***
 
