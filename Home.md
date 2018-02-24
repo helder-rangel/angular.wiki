@@ -1,10 +1,12 @@
 # Angular
 # Projeto Angular para a Disciplina Linguagem de Script
 <img src="https://angular.io/assets/images/logos/angular/angular.png">
+## Descrição
+
+***
 
 Foi implementada uma Single Page Aplication (SPA) utilizando o framework Angular. O projeto é baseado nos cursos on-line sobre Angular feitos nos sites loiane.training e udemy.com, entre dezembro de 2017 e fevereiro de 2018.
 
-Desenvolvido localmente, sendo o Windows 10, Nodejs 8.9.3 e NPM 5.6.0, Angular Cli 1.6.5 e o editor de scripts Visual Studio Code, com TypeScript 2.5.3. Foram utilizados o frameworks Bootstrap 4.0, bem como bibliotecas JavaScript como Jquery 3.3 e Hammer 2.0.8. O Angular tem como requisito recomendável a versão node 6.9.x ou  superior e npm 3.x.x ou superior. Para identificar as respectivas versões instaladas no sistema operacional basta usar os comandos node -v e npm -v, no terminal. 
 <img src="http://helderrangel.com.br/imagens/blocos-angular.png">
 
 Para criar o projeto, use o comando ng g new nomedoprojeto - que deve começar com uma letra. Em seguida, entre no diretório nomedoprojeto para criar ali componentes, diretivas, serviços, utilizando o Angular cli:
