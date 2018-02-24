@@ -5,4 +5,7 @@ Há recursos como busca de ofertas, menu principal, chamadas para as principais 
 ![Tela da aplicação](http://helderrangel.com.br/imagens/telapeixeurbano.png)
 Foram utilizados no Angular as seguintes bibliotecas:
 * [Bootsrap](https://angular-ui.github.io/bootstrap/)
-* 
+* [JQuery](https://jquery.com)
+* [rxjs](http://reactivex.io/rxjs/)
+
+ 
