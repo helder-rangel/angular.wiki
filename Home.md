@@ -1,5 +1,5 @@
 # Angular
-Projeto Angular para a Disciplina Linguagem de Script
+# Projeto Angular para a Disciplina Linguagem de Script
 <img src="https://angular.io/assets/images/logos/angular/angular.png">
 
 Foi implementada uma Single Page Aplication (SPA) utilizando o framework Angular. O projeto é baseado nos cursos on-line sobre Angular feitos nos sites loiane.training e udemy.com, entre dezembro de 2017 e fevereiro de 2018.
